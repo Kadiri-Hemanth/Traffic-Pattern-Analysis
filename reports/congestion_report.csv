@@ -1,0 +1,17 @@
+Hour,Vehicle_Count,Traffic_Rank,Congestion_Level
+6,154,0.0625,Low
+7,283,0.1875,Low
+8,478,0.75,High
+9,543,0.8125,High
+10,369,0.40625,Medium
+11,327,0.25,Low
+12,391,0.5,Medium
+13,413,0.59375,Medium
+14,349,0.3125,Low
+15,369,0.40625,Medium
+16,456,0.6875,High
+17,629,0.9375,High
+18,696,1.0,High
+19,589,0.875,High
+20,413,0.59375,Medium
+21,260,0.125,Low
