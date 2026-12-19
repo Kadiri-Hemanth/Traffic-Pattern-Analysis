@@ -1,0 +1,257 @@
+Hour,Vehicle_Type,Location,Vehicle_Count
+6,Car,City Center,20
+6,Bike,City Center,17
+6,Bus,City Center,5
+6,Truck,City Center,6
+6,Car,Highway,17
+6,Bike,Highway,14
+6,Bus,Highway,4
+6,Truck,Highway,5
+6,Car,Main Road,15
+6,Bike,Main Road,13
+6,Bus,Main Road,4
+6,Truck,Main Road,4
+6,Car,Market Road,12
+6,Bike,Market Road,11
+6,Bus,Market Road,3
+6,Truck,Market Road,4
+7,Car,City Center,37
+7,Bike,City Center,32
+7,Bus,City Center,9
+7,Truck,City Center,11
+7,Car,Highway,31
+7,Bike,Highway,27
+7,Bus,Highway,7
+7,Truck,Highway,9
+7,Car,Main Road,27
+7,Bike,Main Road,23
+7,Bus,Main Road,6
+7,Truck,Main Road,8
+7,Car,Market Road,23
+7,Bike,Market Road,20
+7,Bus,Market Road,6
+7,Truck,Market Road,7
+8,Car,City Center,62
+8,Bike,City Center,53
+8,Bus,City Center,15
+8,Truck,City Center,18
+8,Car,Highway,53
+8,Bike,Highway,46
+8,Bus,Highway,13
+8,Truck,Highway,15
+8,Car,Main Road,46
+8,Bike,Main Road,40
+8,Bus,Main Road,11
+8,Truck,Main Road,13
+8,Car,Market Road,39
+8,Bike,Market Road,34
+8,Bus,Market Road,9
+8,Truck,Market Road,11
+9,Car,City Center,71
+9,Bike,City Center,61
+9,Bus,City Center,17
+9,Truck,City Center,20
+9,Car,Highway,60
+9,Bike,Highway,52
+9,Bus,Highway,14
+9,Truck,Highway,17
+9,Car,Main Road,52
+9,Bike,Main Road,45
+9,Bus,Main Road,12
+9,Truck,Main Road,15
+9,Car,Market Road,45
+9,Bike,Market Road,38
+9,Bus,Market Road,11
+9,Truck,Market Road,13
+10,Car,City Center,48
+10,Bike,City Center,41
+10,Bus,City Center,11
+10,Truck,City Center,14
+10,Car,Highway,41
+10,Bike,Highway,35
+10,Bus,Highway,10
+10,Truck,Highway,12
+10,Car,Main Road,36
+10,Bike,Main Road,31
+10,Bus,Main Road,8
+10,Truck,Main Road,10
+10,Car,Market Road,30
+10,Bike,Market Road,26
+10,Bus,Market Road,7
+10,Truck,Market Road,9
+11,Car,City Center,43
+11,Bike,City Center,36
+11,Bus,City Center,10
+11,Truck,City Center,12
+11,Car,Highway,36
+11,Bike,Highway,31
+11,Bus,Highway,9
+11,Truck,Highway,10
+11,Car,Main Road,32
+11,Bike,Main Road,27
+11,Bus,Main Road,8
+11,Truck,Main Road,9
+11,Car,Market Road,27
+11,Bike,Market Road,23
+11,Bus,Market Road,6
+11,Truck,Market Road,8
+12,Car,City Center,51
+12,Bike,City Center,44
+12,Bus,City Center,12
+12,Truck,City Center,15
+12,Car,Highway,43
+12,Bike,Highway,37
+12,Bus,Highway,10
+12,Truck,Highway,12
+12,Car,Main Road,38
+12,Bike,Main Road,32
+12,Bus,Main Road,9
+12,Truck,Main Road,11
+12,Car,Market Road,32
+12,Bike,Market Road,28
+12,Bus,Market Road,8
+12,Truck,Market Road,9
+13,Car,City Center,54
+13,Bike,City Center,46
+13,Bus,City Center,13
+13,Truck,City Center,15
+13,Car,Highway,46
+13,Bike,Highway,39
+13,Bus,Highway,11
+13,Truck,Highway,13
+13,Car,Main Road,40
+13,Bike,Main Road,34
+13,Bus,Main Road,10
+13,Truck,Main Road,11
+13,Car,Market Road,34
+13,Bike,Market Road,29
+13,Bus,Market Road,8
+13,Truck,Market Road,10
+14,Car,City Center,45
+14,Bike,City Center,39
+14,Bus,City Center,11
+14,Truck,City Center,13
+14,Car,Highway,39
+14,Bike,Highway,33
+14,Bus,Highway,9
+14,Truck,Highway,11
+14,Car,Main Road,34
+14,Bike,Main Road,29
+14,Bus,Main Road,8
+14,Truck,Main Road,10
+14,Car,Market Road,29
+14,Bike,Market Road,24
+14,Bus,Market Road,7
+14,Truck,Market Road,8
+15,Car,City Center,48
+15,Bike,City Center,41
+15,Bus,City Center,11
+15,Truck,City Center,14
+15,Car,Highway,41
+15,Bike,Highway,35
+15,Bus,Highway,10
+15,Truck,Highway,12
+15,Car,Main Road,36
+15,Bike,Main Road,31
+15,Bus,Main Road,8
+15,Truck,Main Road,10
+15,Car,Market Road,30
+15,Bike,Market Road,26
+15,Bus,Market Road,7
+15,Truck,Market Road,9
+16,Car,City Center,60
+16,Bike,City Center,51
+16,Bus,City Center,14
+16,Truck,City Center,17
+16,Car,Highway,51
+16,Bike,Highway,43
+16,Bus,Highway,12
+16,Truck,Highway,14
+16,Car,Main Road,44
+16,Bike,Main Road,38
+16,Bus,Main Road,10
+16,Truck,Main Road,13
+16,Car,Market Road,37
+16,Bike,Market Road,32
+16,Bus,Market Road,9
+16,Truck,Market Road,11
+17,Car,City Center,82
+17,Bike,City Center,70
+17,Bus,City Center,20
+17,Truck,City Center,23
+17,Car,Highway,70
+17,Bike,Highway,60
+17,Bus,Highway,17
+17,Truck,Highway,20
+17,Car,Main Road,61
+17,Bike,Main Road,52
+17,Bus,Main Road,14
+17,Truck,Main Road,17
+17,Car,Market Road,52
+17,Bike,Market Road,44
+17,Bus,Market Road,12
+17,Truck,Market Road,15
+18,Car,City Center,91
+18,Bike,City Center,78
+18,Bus,City Center,22
+18,Truck,City Center,26
+18,Car,Highway,77
+18,Bike,Highway,66
+18,Bus,Highway,18
+18,Truck,Highway,22
+18,Car,Main Road,67
+18,Bike,Main Road,58
+18,Bus,Main Road,16
+18,Truck,Main Road,19
+18,Car,Market Road,57
+18,Bike,Market Road,49
+18,Bus,Market Road,14
+18,Truck,Market Road,16
+19,Car,City Center,77
+19,Bike,City Center,66
+19,Bus,City Center,18
+19,Truck,City Center,22
+19,Car,Highway,65
+19,Bike,Highway,56
+19,Bus,Highway,16
+19,Truck,Highway,19
+19,Car,Main Road,57
+19,Bike,Main Road,49
+19,Bus,Main Road,14
+19,Truck,Main Road,16
+19,Car,Market Road,48
+19,Bike,Market Road,41
+19,Bus,Market Road,11
+19,Truck,Market Road,14
+20,Car,City Center,54
+20,Bike,City Center,46
+20,Bus,City Center,13
+20,Truck,City Center,15
+20,Car,Highway,46
+20,Bike,Highway,39
+20,Bus,Highway,11
+20,Truck,Highway,13
+20,Car,Main Road,40
+20,Bike,Main Road,34
+20,Bus,Main Road,10
+20,Truck,Main Road,11
+20,Car,Market Road,34
+20,Bike,Market Road,29
+20,Bus,Market Road,8
+20,Truck,Market Road,10
+21,Car,City Center,34
+21,Bike,City Center,29
+21,Bus,City Center,8
+21,Truck,City Center,10
+21,Car,Highway,29
+21,Bike,Highway,25
+21,Bus,Highway,7
+21,Truck,Highway,8
+21,Car,Main Road,25
+21,Bike,Main Road,22
+21,Bus,Main Road,6
+21,Truck,Main Road,7
+21,Car,Market Road,21
+21,Bike,Market Road,18
+21,Bus,Market Road,5
+21,Truck,Market Road,6
